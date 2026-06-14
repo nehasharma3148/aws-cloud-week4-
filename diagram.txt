@@ -1,0 +1,20 @@
+AWS Cloud Engineering - Week 4
+VPC Fundamentals and Subnet Design
+
+VPC (10.0.0.0/16)
+│
+├── Public Subnet 1 (10.0.1.0/24)
+│     └── EC2 Instance (week4-test-ec2)
+│
+├── Public Subnet 2 (10.0.2.0/24)
+│
+├── Private Subnet 1 (10.0.11.0/24)
+│
+└── Private Subnet 2 (10.0.12.0/24)
+
+Internet Gateway (IGW)
+│
+▼
+Public Route Table
+│
+└── 0.0.0.0/0 → Internet Gateway
